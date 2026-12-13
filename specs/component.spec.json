@@ -50,6 +50,11 @@
       "file": "SECURITY_SPEC.md",
       "path": "../sdkwork-specs/SECURITY_SPEC.md",
       "purpose": "Protected API and security rules."
+    },
+    {
+      "file": "CERTIFICATE_SPEC.md",
+      "path": "../sdkwork-specs/CERTIFICATE_SPEC.md",
+      "purpose": "Certificate inventory, wildcard coverage key, issuance, renewal, and TLS serving rules."
     }
   ],
   "contracts": {
