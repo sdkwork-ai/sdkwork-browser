@@ -40,9 +40,10 @@ pub fn build_router(state: BrowserGatewayState) -> Router {
 
 async fn create_session(
     Extension(state): Extension<BrowserGatewayState>,
+    context: Option<Extension<sdkwork_web_core::WebRequestContext>>,
     Json(command): Json<BrowserOperationCommand>,
 ) -> Result<axum::response::Response, sdkwork_routes_browser_support::BrowserApiProblem> {
-    let platform = state.platform();
+    let platform = state.platform_for_scope(context.as_deref())?;
     let mut guard = platform.lock().await;
     let normalized = command.action.to_ascii_lowercase();
     match normalized.as_str() {
@@ -68,9 +69,10 @@ async fn create_session(
 
 async fn create_tab(
     Extension(state): Extension<BrowserGatewayState>,
+    context: Option<Extension<sdkwork_web_core::WebRequestContext>>,
     Json(command): Json<BrowserOperationCommand>,
 ) -> Result<axum::response::Response, sdkwork_routes_browser_support::BrowserApiProblem> {
-    let platform = state.platform();
+    let platform = state.platform_for_scope(context.as_deref())?;
     let mut guard = platform.lock().await;
     if guard.active_engine_id().is_none() {
         guard.start_engine().await?;
@@ -103,9 +105,10 @@ async fn create_tab(
 
 async fn create_ai_action(
     Extension(state): Extension<BrowserGatewayState>,
+    context: Option<Extension<sdkwork_web_core::WebRequestContext>>,
     Json(command): Json<BrowserOperationCommand>,
 ) -> Result<axum::response::Response, sdkwork_routes_browser_support::BrowserApiProblem> {
-    let platform = state.platform();
+    let platform = state.platform_for_scope(context.as_deref())?;
     let normalized = command.action.to_ascii_lowercase().replace('-', "");
     if normalized == "mcplisttools" {
         let tools = {

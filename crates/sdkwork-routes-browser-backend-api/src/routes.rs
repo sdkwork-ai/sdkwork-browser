@@ -19,10 +19,11 @@ pub fn build_router(state: BrowserGatewayState) -> Router {
 
 async fn list_sessions(
     Extension(state): Extension<BrowserGatewayState>,
+    context: Option<Extension<sdkwork_web_core::WebRequestContext>>,
     Query(query): Query<BrowserListQuery>,
 ) -> Result<axum::response::Response, sdkwork_routes_browser_support::BrowserApiProblem> {
     let params = query.offset_params()?;
-    let platform = state.platform();
+    let platform = state.platform_for_scope(context.as_deref())?;
     let page = {
         let guard = platform.lock().await;
         guard.list_operator_sessions_page(params)
@@ -32,10 +33,11 @@ async fn list_sessions(
 
 async fn list_engines(
     Extension(state): Extension<BrowserGatewayState>,
+    context: Option<Extension<sdkwork_web_core::WebRequestContext>>,
     Query(query): Query<BrowserListQuery>,
 ) -> Result<axum::response::Response, sdkwork_routes_browser_support::BrowserApiProblem> {
     let params = query.offset_params()?;
-    let platform = state.platform();
+    let platform = state.platform_for_scope(context.as_deref())?;
     let page = {
         let guard = platform.lock().await;
         guard.list_operator_engines_page(params)
@@ -45,8 +47,9 @@ async fn list_engines(
 
 async fn agent_diagnostics(
     Extension(state): Extension<BrowserGatewayState>,
+    context: Option<Extension<sdkwork_web_core::WebRequestContext>>,
 ) -> Result<axum::response::Response, sdkwork_routes_browser_support::BrowserApiProblem> {
-    let platform = state.platform();
+    let platform = state.platform_for_scope(context.as_deref())?;
     let diagnostics = {
         let guard = platform.lock().await;
         guard.agent_runtime_diagnostics()
