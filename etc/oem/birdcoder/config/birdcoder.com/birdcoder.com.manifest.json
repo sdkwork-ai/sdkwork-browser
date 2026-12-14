@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "birdcoder",
+    "domain": "birdcoder.com",
+    "bindingSha256": "c723885a067550bd016ff073ffbdd65c0e41e98d80e3eb5f1edbb0c388df1492",
+    "bindingPath": "etc/oem/birdcoder/oem.json"
+  },
+  "files": [
+    {
+      "file": "birdcoder.com.sdkwork-browser-flutter-mobile.cloud.demo.json",
+      "format": "flutter",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "flutter-android",
+      "sha256": "3002195fa599b49f17019bd67ad15e621ff3e2060da22425b1303c7eb841c3af",
+      "surfaceId": "sdkwork-browser-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-flutter-mobile.cloud.development.json",
+      "format": "flutter",
+      "profileId": "cloud.development",
+      "runtimeTarget": "flutter-android",
+      "sha256": "fea3cb9fd5382d81a4aa8f3e69e6553652b78df3fc8008e45045c1c3a2f2acb6",
+      "surfaceId": "sdkwork-browser-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-flutter-mobile.cloud.production.json",
+      "format": "flutter",
+      "profileId": "cloud.production",
+      "runtimeTarget": "flutter-android",
+      "sha256": "e65d9e8297d9a32670e18c64dd3acd98cd13891b3c7afe301e9b0645cc76cf49",
+      "surfaceId": "sdkwork-browser-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-flutter-mobile.cloud.staging.json",
+      "format": "flutter",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "flutter-android",
+      "sha256": "84088b969dfab011ee9a1edc72cd4bc749e8147bf5aaae46c1695cbb8edc248d",
+      "surfaceId": "sdkwork-browser-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-flutter-mobile.cloud.test.json",
+      "format": "flutter",
+      "profileId": "cloud.test",
+      "runtimeTarget": "flutter-android",
+      "sha256": "d243657687b233dfeaba6d108a84d4b97f68b8556b4604be8f908188b611f3c9",
+      "surfaceId": "sdkwork-browser-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-flutter-mobile.standalone.demo.json",
+      "format": "flutter",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "flutter-android",
+      "sha256": "7dbc044ffb0450553ea26021c4bc43882e2d6a3da757853685eca0cee0543946",
+      "surfaceId": "sdkwork-browser-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-flutter-mobile.standalone.development.json",
+      "format": "flutter",
+      "profileId": "standalone.development",
+      "runtimeTarget": "flutter-android",
+      "sha256": "ed226317d5948576b937ab95cbda860e6f3375bcc83bff60300be901d9a5fe50",
+      "surfaceId": "sdkwork-browser-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-flutter-mobile.standalone.production.json",
+      "format": "flutter",
+      "profileId": "standalone.production",
+      "runtimeTarget": "flutter-android",
+      "sha256": "e48fc2327d73dba1eab1d9bd613a428cc102cad0a01033cb3f760d0907f40b41",
+      "surfaceId": "sdkwork-browser-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-flutter-mobile.standalone.staging.json",
+      "format": "flutter",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "flutter-android",
+      "sha256": "d850a7860a91305f5cd2b27c474ee7e53db755db12b545a7914736de6f3178e7",
+      "surfaceId": "sdkwork-browser-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-flutter-mobile.standalone.test.json",
+      "format": "flutter",
+      "profileId": "standalone.test",
+      "runtimeTarget": "flutter-android",
+      "sha256": "b0ea8d86f8fad9687d63d80af54ad79767c21095a8ea1c0869384b91e39dfcfd",
+      "surfaceId": "sdkwork-browser-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-h5.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "3d9eeefb78dc2d6d067241778a3b2af959f6538269001830914496685c410017",
+      "surfaceId": "sdkwork-browser-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-h5.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "63011b4cbeafe59803c323172c8e88909b84e28910f1598db1f9d8b24f4f64df",
+      "surfaceId": "sdkwork-browser-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-h5.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "6041cbba791c1126cbfa552cc888a9d2f508bce20518c730d3a9abf2d1d33933",
+      "surfaceId": "sdkwork-browser-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-h5.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "2e278f0caf424abf09f958cdc180cba8cb645bf45ef0db93a6dae50596aaedf7",
+      "surfaceId": "sdkwork-browser-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-h5.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "abdd1e3fa60a7b84bdf1aa51761b289d1f5fed14aaef64687789e7ae938a6353",
+      "surfaceId": "sdkwork-browser-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-h5.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "0c325a8dce191d280f8aedb69c9980efa70c3420588272374412d6d5990b17b3",
+      "surfaceId": "sdkwork-browser-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-h5.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "3986b153cda08d7cbbd08616a70ac4ada9ee5a30f7aae4d77b491d4ab5e8f497",
+      "surfaceId": "sdkwork-browser-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-h5.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "d58bfb70f73c1bbfd44a039249be7df9321eff9100f611be89d44eac1fa77cd2",
+      "surfaceId": "sdkwork-browser-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-h5.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "4aa5fd238de66c878f82fa54ba40493f2bf71140fd92952714ba051916872ea3",
+      "surfaceId": "sdkwork-browser-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-h5.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "5e649fbb89505a9dca9722a317830767f5c490b0f71e6979a09d0cbc37a565c2",
+      "surfaceId": "sdkwork-browser-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "329a4a66a655959dc55b564f9b435f7a41102ff5311635d396c58e016168a303",
+      "surfaceId": "sdkwork-browser-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "b9cb786de44bda3ff6e48ae1821d7211bc272cf5b882b28b0ade1d26d0c51f63",
+      "surfaceId": "sdkwork-browser-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "3db41980de80d7e88edc93d9045db0460c46183bb6cb05ef7da9deb7cc4a2786",
+      "surfaceId": "sdkwork-browser-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "4b4ac1bf43c5ae507d41fb34ed6abfc1990623d62d6f3dc5024de83532763f4c",
+      "surfaceId": "sdkwork-browser-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "2bd950206e5346eabdfe142c0125f880e870a5dfbe2473a91547477aa0b7700b",
+      "surfaceId": "sdkwork-browser-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "e8c5ab11a1e985379edc026bc0a5181aea25dee8714ddb95d447e1d2076f446c",
+      "surfaceId": "sdkwork-browser-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "1964f0530ae8ca1df5793f219e8eae7867b1df6a22473e94adae1ce9f2cae16a",
+      "surfaceId": "sdkwork-browser-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "60c9292dc5194b96ab9c21643195171e484114a14a55f0e50bf7dbe7e6414beb",
+      "surfaceId": "sdkwork-browser-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "0ae3ac6d0d374faaf8333cf1f377f833d2d7310731cfcd984702ddf154b3548e",
+      "surfaceId": "sdkwork-browser-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-browser-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "7a15be29106deb02807cf354464e4215da3d32cb82f405c3f160a9b50d60365a",
+      "surfaceId": "sdkwork-browser-pc"
+    }
+  ]
+}
