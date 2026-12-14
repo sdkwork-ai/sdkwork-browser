@@ -32,8 +32,8 @@
     "@sdkwork/iam-credential-entry": "workspace:*",
     "@tauri-apps/api": "^2.8.0",
     "@tanstack/react-router": "^1.166.2",
-    "react": "^19.0.1",
-    "react-dom": "^19.0.1",
+    "react": "catalog:",
+    "react-dom": "catalog:",
     "zustand": "^5.0.11",
     "tailwindcss": "^4.1.14",
     "@tailwindcss/vite": "^4.1.14"
