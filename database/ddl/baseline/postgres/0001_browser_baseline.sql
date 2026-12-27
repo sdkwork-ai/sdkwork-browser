@@ -176,3 +176,16 @@ ALTER TABLE browser_download ALTER COLUMN organization_id SET DEFAULT 0;
 ALTER TABLE browser_download ALTER COLUMN organization_id SET NOT NULL;
 
 COMMIT;
+
+-- Reference/FK and tenant-scope supporting indexes (DATABASE_SPEC.md section 10.1,
+-- DB180; baseline parity with 0002_browser_reference_indexes).
+CREATE INDEX IF NOT EXISTS idx_browser_session_tenant_scope
+    ON browser_session (tenant_id, id);
+CREATE INDEX IF NOT EXISTS idx_browser_bookmark_tenant_scope
+    ON browser_bookmark (tenant_id, id);
+CREATE INDEX IF NOT EXISTS idx_browser_history_tenant_scope
+    ON browser_history (tenant_id, id);
+CREATE INDEX IF NOT EXISTS idx_browser_tab_tenant_scope
+    ON browser_tab (tenant_id, id);
+CREATE INDEX IF NOT EXISTS idx_browser_download_tenant_scope
+    ON browser_download (tenant_id, id);
