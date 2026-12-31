@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:8ec60e6a4a857baa9e89e6cecc82ce4d76b5a699fd7925e2a7fe2bc6cd5aed03",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-browser-backend-sdk",
+  "sdkName": "sdkwork-browser-backend-sdk",
+  "title": "Browser Backend Sdk",
+  "sdkOwner": "sdkwork-browser",
+  "apiAuthority": "sdkwork-browser-backend-api",
+  "apiPrefix": null,
+  "surface": "backend-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": null,
+  "packageName": "@sdkwork/browser-backend-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/browser-backend-sdk",
+      "transportPackageName": "sdkwork-browser-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-browser-backend-sdk-typescript",
+      "generatedOutput": "sdkwork-browser-backend-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-browser-backend-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/browser-backend-sdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-browser-backend-sdk",
+      "transportPackageName": "sdkwork-browser-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-browser-backend-sdk-python",
+      "generatedOutput": "sdkwork-browser-backend-sdk-python/generated/server-openapi",
+      "generatedReadme": "sdkwork-browser-backend-sdk-python/generated/server-openapi/README.md",
+      "install": "pip install sdkwork-browser-backend-sdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-browser-backend-sdk",
+      "transportPackageName": "sdkwork-browser-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-browser-backend-sdk-java",
+      "generatedOutput": "sdkwork-browser-backend-sdk-java/generated/server-openapi",
+      "generatedReadme": "sdkwork-browser-backend-sdk-java/generated/server-openapi/README.md",
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-browser-backend-sdk:LATEST",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-browser-backend-sdk",
+      "transportPackageName": "sdkwork-browser-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-browser-backend-sdk-rust",
+      "generatedOutput": "sdkwork-browser-backend-sdk-rust/generated/server-openapi",
+      "generatedReadme": "sdkwork-browser-backend-sdk-rust/generated/server-openapi/README.md",
+      "install": "cargo add sdkwork-browser-backend-sdk",
+      "status": "materialized",
+      "version": null
+    }
+  ],
+  "resources": [
+    {
+      "name": "browser.engines",
+      "tag": "browser",
+      "operations": [
+        {
+          "operationId": "engines.list",
+          "callPath": "browser.engines.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/browser/engines",
+          "auth": "dual-token",
+          "summary": "browser.engines.list"
+        }
+      ]
+    },
+    {
+      "name": "browser.sessions",
+      "tag": "browser",
+      "operations": [
+        {
+          "operationId": "sessions.list",
+          "callPath": "browser.sessions.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/browser/sessions",
+          "auth": "dual-token",
+          "summary": "browser.sessions.list"
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/browser-backend-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-browser-backend-sdk-typescript/generated/server-openapi/README.md",
+      "sdkwork-browser-backend-sdk-python/generated/server-openapi/README.md",
+      "sdkwork-browser-backend-sdk-java/generated/server-openapi/README.md",
+      "sdkwork-browser-backend-sdk-rust/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": "node sdks/sdkwork-browser-backend-sdk/bin/generate-sdk.mjs",
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": []
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
